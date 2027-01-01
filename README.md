@@ -1,96 +1,27 @@
-\# Crazy Eights – Java Console Game
+# Crazy Eights
 
+I made a simplified version of the Crazy Eights card game in Java as part of a university assignment at the University of Ioannina.
 
+The game runs in the terminal and you play against the computer.
 
-A console-based implementation of the \*\*Crazy Eights\*\* card game developed in Java.
+## How to play
 
+Both players start with 7 cards.
 
+You can play a card if it has the same number or suit as the card on the table. An 8 can be played on any card.
 
-The project was originally created as a university exercise and was later completed and adjusted so that the game can be played from the terminal.
+Enter the number next to the card you want to play or enter 0 to draw a new card.
 
+The first player to get rid of all their cards wins. The game also ends if the deck runs out of cards.
 
+## How to run
 
-\## Game Rules
+You need a Java Development Kit (JDK) installed.
 
-
-
-The game is played between a human player and the computer.
-
-
-
-\* Each player starts with 7 cards.
-
-\* A card can be played if it matches the number or suit of the card on the table.
-
-\* An 8 can be played on any card.
-
-\* If the player cannot or does not want to play a card, they can draw from the deck.
-
-\* The first player to get rid of all their cards wins.
-
-
-
-\## Project Structure
-
-
-
-\* `Card.java` — represents an individual playing card
-
-\* `Pile.java` — creates, stores and shuffles the deck
-
-\* `Hand.java` — manages the cards held by each player
-
-\* `Player.java` — handles human and computer player behavior
-
-\* `Table.java` — keeps track of the current card on the table
-
-\* `Game.java` — contains the main game loop and turn logic
-
-\* `CrazyEights.java` — application entry point
-
-
-
-\## Concepts Demonstrated
-
-
-
-\* Object-Oriented Programming
-
-\* Classes and objects
-
-\* Encapsulation
-
-\* Collections
-
-\* Randomization
-
-\* User input
-
-\* Game-loop logic
-
-\* Interaction between multiple objects
-
-
-
-\## Compile and Run
-
-
-
-From the `src` directory:
-
-
+Open a terminal in the project folder and run:
 
 ```bash
-
-javac crazyEights/\*.java
-
+cd src
+javac crazyEights/*.java
 java crazyEights.CrazyEights
-
 ```
-
-
-
-The game will start in the terminal and display the player's hand. Select a card by entering its corresponding number, or enter `0` to draw a card.
-
-
-
