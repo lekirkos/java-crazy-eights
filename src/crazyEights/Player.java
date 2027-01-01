@@ -64,6 +64,12 @@ public class Player {
                     name + ", select a card number or enter 0 to draw: "
             );
 
+            if (!input.hasNextInt()) {
+                input.next();
+                System.out.println("Invalid card number.");
+                continue;
+            }
+
             int choice = input.nextInt();
 
             if (choice == 0) {
